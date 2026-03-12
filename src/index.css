@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #10b981; /* Emerald 500 */
+  --color-secondary: #f59e0b; /* Amber 500 */
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  direction: rtl;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-slate-200 shadow-sm;
+}
